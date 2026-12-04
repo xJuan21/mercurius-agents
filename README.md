@@ -27,7 +27,7 @@ can rate them. Code reviews wait, and nobody knows what the AI tools cost.
 | A disk alert arrives | **Sentinel** | Checks known issues, rates it high and proposes a message for the person on call |
 | A developer pastes a line | **Forge** | Compiles it without running it, checks it against the team's standards and names the broken rule |
 | A lead asks "what did the agents cost?" | **Query** | Writes the SQL, validates it without running it, and shows it |
-| A class needs tests | **Tester** | Reads the class, writes `%UnitTest` tests and compiles them in a throwaway namespace. A person reads the code and approves it, and the tests run in a fresh throwaway namespace. The result lands in the inbox |
+| A class needs tests | **Tester** | Reads the class, writes `%UnitTest` tests and compiles them in a throwaway namespace. A person reads the code and approves it, then the tests run in a fresh throwaway namespace. The result lands in the inbox |
 | A new need appears | **Build an agent** | Anyone with access creates a new agent in the UI, with its own decisions, tools and fallback rules. It runs in the production straight away, with no new class |
 
 Agents are stored records, not generated classes. One runtime runs them all. Each agent has
